@@ -1,0 +1,2 @@
+changes changes and changes to be done
+finally after pull command , the data is merged without any permission.
